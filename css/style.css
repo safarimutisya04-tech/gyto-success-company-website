@@ -3114,3 +3114,20 @@ html {
 .footer {
   margin-top: 0 !important;
 }
+
+/* ── Home page only: remove gap between CTA and footer ───── */
+.cta-section + .footer,
+.cta-section + footer {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.cta-section {
+  display: block;
+  margin-bottom: 0 !important;
+}
+
+.reviews-section {
+  margin-bottom: 0 !important;
+  padding-bottom: 80px !important;
+}
